@@ -5,7 +5,9 @@
 ## 프로토타입
 
 - Figma 보기 링크: (여기에 링크)
-- 화면 흐름 캡처: [figma/화면흐름_Hotspot.png](figma/화면흐름_Hotspot.png)
+- 화면 흐름 캡처: [codyssey-4-1
+/project-wiki-ui/figma/화면흐름_Hotspot.png](codyssey-4-1
+/project-wiki-ui/figma/화면흐름_Hotspot.png)
 
 ## 사용한 도구
 
