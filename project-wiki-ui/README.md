@@ -4,7 +4,7 @@
 
 ## 프로토타입
 
-- Figma 보기 링크: https://www.figma.com/proto/pwgbJ3O93BeTrsMsqwlF1h/codyssey?node-id=3-8&p=f&t=U4eibWktDn7XT6rd-1&scaling=contain&content-scaling=fixed&page-id=1%3A2
+- Figma 보기 링크: https://www.figma.com/proto/pwgbJ3O93BeTrsMsqwlF1h/codyssey?node-id=3-9&p=f&t=sdykVsO6yn4EFIiu-0&scaling=contain&content-scaling=fixed&page-id=1%3A2&starting-point-node-id=3%3A9
 - 화면 흐름 캡처: [figma/flow_hotspot.png](figma/flow_hotspot.png)
 
 ## 사용한 도구
